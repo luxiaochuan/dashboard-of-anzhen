@@ -1,0 +1,10 @@
+// OpenCode configuration file
+// This file contains configuration for the OpenCode development environment
+
+{
+  "version": "1.0.0",
+  "name": "dashboard-of-anzhen",
+  "description": "Dashboard project for 安贞",
+  "author": "luxiaochuan",
+  "license": "MIT"
+}
